@@ -1,0 +1,31 @@
+# Netlify deployment config for Deva Darshini N.S. portfolio
+# This is a static HTML/CSS/JS site — no build step required.
+# The Vite build in this repo only bundles the scaffold; the real
+# portfolio is the root index.html + css/ + js/ + assets/ folders.
+
+[build]
+  publish = "."
+  command = ""
+
+# Sensible caching: HTML always fresh, assets cached
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "SAMEORIGIN"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/css/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/js/*"
+  [headers.values]
+    Cache-Control = "public, max-age=86400"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

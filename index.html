@@ -1,0 +1,636 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deva Darshini N.S. | Personal Portfolio</title>
+  <meta name="description" content="Personal portfolio of Deva Darshini N.S. — B.Tech Information Technology student and aspiring Full Stack Developer. Explore projects including DirectFarm (Smart India Hackathon 2026), skills in HTML5, CSS3, JavaScript, Python and Java, education, and the CodeOrbit Tech internship." />
+  <meta name="keywords" content="Deva Darshini N.S., Deva Darshini, portfolio, Full Stack Developer, Information Technology, CodeOrbit Tech, DirectFarm, Smart India Hackathon" />
+  <meta name="author" content="Deva Darshini N.S." />
+  <meta name="robots" content="index, follow" />
+  <!-- Canonical URL: update the placeholder below with your live Netlify URL after deployment -->
+  <link rel="canonical" href="https://deva-darshini-portfolio.netlify.app/" />
+  <!-- Open Graph (Facebook / LinkedIn / WhatsApp previews) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Deva Darshini N.S. | Personal Portfolio" />
+  <meta property="og:description" content="B.Tech IT student and aspiring Full Stack Developer. Projects, skills, education and internship experience." />
+  <meta property="og:url" content="https://deva-darshini-portfolio.netlify.app/" />
+  <meta property="og:site_name" content="Deva Darshini N.S. Portfolio" />
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Deva Darshini N.S. | Personal Portfolio" />
+  <meta name="twitter:description" content="B.Tech IT student and aspiring Full Stack Developer. Projects, skills, education and internship experience." />
+  <!-- Structured data for Google -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Deva Darshini N.S.",
+    "url": "https://deva-darshini-portfolio.netlify.app/",
+    "jobTitle": "Full Stack Development Intern",
+    "description": "B.Tech Information Technology student and aspiring Full Stack Developer.",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Prince Shri Venkateshwara Padmavathy Engineering College"
+    },
+    "sameAs": [
+      "https://github.com/Devadarshini-NS",
+      "https://linkedin.com/in/deva-darshini-n-s-74340a393"
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700;900&family=Playfair+Display:wght@500;600;700&family=Rajdhani:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+</head>
+<body>
+
+  <!-- ================= CINEMATIC BACKGROUND CANVAS ================= -->
+  <canvas id="bg-canvas" class="bg-canvas"></canvas>
+
+  <!-- Lightning flash overlay (triggered by JS) -->
+  <div class="lightning-flash" id="lightning-flash" aria-hidden="true"></div>
+
+  <!-- ================= NAVIGATION ================= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="Deva Darshini N.S. — home"><span class="logo-serif">D</span><span class="logo-serif">D</span><span class="logo-dot">.</span></a>
+
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#experience" class="nav-link">Experience</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="nav-btn">Contact Me</a>
+        <button class="nav-hamburger" id="nav-hamburger" aria-label="Toggle menu" aria-expanded="false" aria-controls="nav-links">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ================= HERO SECTION ================= -->
+  <section class="hero" id="home">
+    <div class="hero-overlay"></div>
+    <svg class="lightning-bolt bolt-hero-1" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF4545"/></svg>
+    <svg class="lightning-bolt bolt-hero-2" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF1717"/></svg>
+
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-pulse"></span>
+          CINEMATIC 3D PORTFOLIO
+        </div>
+
+        <h1 class="hero-title">
+          <span class="name-line">DEVA DARSHINI N.S.</span>
+        </h1>
+
+        <h2 class="hero-subtitle">Building Digital Experiences.</h2>
+
+        <p class="hero-description">
+          Information Technology Student | Aspiring Full Stack Developer
+        </p>
+
+        <p class="hero-intro">
+          Exploring technology, building creative solutions, and turning ideas into meaningful digital experiences.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary">Explore Work</a>
+          <a href="#contact" class="btn btn-outline">Contact Me</a>
+        </div>
+
+        <div class="hero-social">
+          <a href="https://github.com/Devadarshini-NS" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-4.77 0-2.84-2.56-5.19-5.74-6.03a22.08 22.08 0 0 0-2.49-.71l-.02-.02a22.08 22.08 0 0 0-11.25 0c-.11.1-.21.21-.31.32a6.46 6.46 0 0 0-2.45 1.58c-.24.12-.48.24-.72.35a6.46 6.46 0 0 0-2.45 1.58c-.18.08-.37.17-.55.28a22.08 22.08 0 0 0-2.49.71c-3.18.84-5.74 3.19-5.74 6.03 0 3.23 3.3 5.42 6.44 4.77a3.37 3.37 0 0 0 .94 2.61v3.87a22.08 22.08 0 0 0 11.25 0c11.07 0 16.42-13.9 16.42-20.74z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/deva-darshini-n-s-74340a393" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+          <a href="mailto:ddnaren2008@gmail.com" class="social-link" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2 .9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="monitor-container" id="monitor-container">
+          <div class="monitor-3d" id="monitor-3d">
+            <div class="monitor-stand"></div>
+            <div class="monitor-base"></div>
+            <div class="monitor-frame"></div>
+            <div class="monitor-screen" id="monitor-screen">
+              <div class="screen-content" id="screen-content"></div>
+            </div>
+            <div class="monitor-glow"></div>
+          </div>
+        </div>
+        <div class="orbital-rings" id="orbital-rings"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT SECTION ================= -->
+  <section class="section" id="about">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header">
+        <svg class="lightning-bolt bolt-section" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF4545"/></svg>
+        <h2 class="section-title"><span class="red-accent">01</span> About Me</h2>
+        <p class="section-subtitle">Get to know me better.</p>
+      </div>
+
+      <div class="about-content">
+        <div class="about-text glass-panel">
+          <div class="glass-shine"></div>
+          <p class="about-intro">
+            Hello! I'm Deva Darshini N.S., currently pursuing my Bachelor of Technology in Information Technology
+            at Prince Shri Venkateshwara Padmavathy Engineering College.
+          </p>
+          <p class="about-body">
+            I'm passionate about learning new technologies, developing websites, exploring creative ideas,
+            and improving my technical abilities. I enjoy combining creativity with technology to build useful
+            digital experiences. My goal is to become a skilled software developer and contribute to innovative
+            technology projects.
+          </p>
+        </div>
+
+        <div class="about-cards">
+          <div class="about-card card-1">
+            <div class="glass-shine"></div>
+            <div class="card-glow"></div>
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+            </div>
+            <h3>Who I Am</h3>
+            <p>An Information Technology student interested in programming, web development, and emerging technologies.</p>
+          </div>
+
+          <div class="about-card card-2">
+            <div class="glass-shine"></div>
+            <div class="card-glow"></div>
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+            </div>
+            <h3>What I Do</h3>
+            <p>Explore web development, build academic projects, experiment with creative ideas, and continuously develop technical skills.</p>
+          </div>
+
+          <div class="about-card card-3">
+            <div class="glass-shine"></div>
+            <div class="card-glow"></div>
+            <div class="card-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2L3 14h9l-1 8 10-12h-9l-1-8z"></path></svg>
+            </div>
+            <h3>My Goal</h3>
+            <p>To become a skilled developer and create innovative digital solutions.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EDUCATION SECTION ================= -->
+  <section class="section" id="education">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header">
+        <svg class="lightning-bolt bolt-section" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF4545"/></svg>
+        <h2 class="section-title"><span class="red-accent">02</span> My Education</h2>
+        <p class="section-subtitle">Academic journey and qualifications.</p>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-line"></div>
+
+        <div class="timeline-item timeline-left">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="glass-shine"></div>
+            <div class="timeline-badge">B.Tech</div>
+            <h3>Bachelor of Technology</h3>
+            <p class="timeline-dept">Department: Information Technology</p>
+            <p class="timeline-college">Prince Shri Venkateshwara Padmavathy Engineering College</p>
+            <div class="timeline-details">
+              <span><strong>Year:</strong> Second Year</span>
+              <span><strong>Graduation:</strong> 2029</span>
+              <span><strong>Performance:</strong> 77%</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="timeline-item timeline-right">
+          <div class="timeline-dot"></div>
+          <div class="timeline-card">
+            <div class="glass-shine"></div>
+            <div class="timeline-badge">HSC</div>
+            <h3>Higher Secondary Education</h3>
+            <p class="timeline-school">Sai Matriculation Higher Secondary School</p>
+            <div class="timeline-details">
+              <span><strong>Performance:</strong> 75%</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= SKILLS SECTION ================= -->
+  <section class="section" id="skills">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header">
+        <svg class="lightning-bolt bolt-section" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF4545"/></svg>
+        <h2 class="section-title"><span class="red-accent">03</span> My Technical Skills</h2>
+        <p class="section-subtitle">Technologies and skills I'm learning and developing.</p>
+      </div>
+
+      <div class="skills-grid">
+        <div class="skill-card" data-skill="Python">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+          </div>
+          <h3>Python</h3>
+          <p>Learning programming fundamentals and scripting with Python.</p>
+        </div>
+
+        <div class="skill-card" data-skill="Java">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3>Java</h3>
+          <p>Studying object-oriented programming concepts with Java.</p>
+        </div>
+
+        <div class="skill-card" data-skill="HTML5">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2L6 9l-2 3L6 15l2 3L14 2z"></path><polyline points="14 2 6 9 2 13 6 15 14 2"></polyline><path d="M10 12L10 22"></path></svg>
+          </div>
+          <h3>HTML5</h3>
+          <p>Building semantic and accessible web page structures.</p>
+        </div>
+
+        <div class="skill-card" data-skill="CSS3">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="2" x2="12" y2="22"></line><path d="M12 22a10 10 0 0 0 10-10c0-2.76-1.17-5.25-3-7.13"></path></svg>
+          </div>
+          <h3>CSS3</h3>
+          <p>Styling websites with modern CSS and responsive design.</p>
+        </div>
+
+        <div class="skill-card" data-skill="JavaScript">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+          </div>
+          <h3>JavaScript</h3>
+          <p>Adding interactivity and dynamic behavior to web pages.</p>
+        </div>
+
+        <div class="skill-card" data-skill="Prompt Engineering">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1L3 5v6c0 5.6 6.8 10 10 10s10-4.4 10-10V5l-9-4z"></path></svg>
+          </div>
+          <h3>Prompt Engineering</h3>
+          <p>Crafting effective prompts to get the best from AI tools.</p>
+        </div>
+
+        <div class="skill-card" data-skill="Problem Solving">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+          </div>
+          <h3>Problem Solving</h3>
+          <p>Breaking down complex challenges into manageable solutions.</p>
+        </div>
+
+        <div class="skill-card" data-skill="Communication">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path></svg>
+          </div>
+          <h3>Communication</h3>
+          <p>Expressing ideas clearly and collaborating effectively.</p>
+        </div>
+
+        <div class="skill-card" data-skill="Team Collaboration">
+          <div class="glass-shine"></div>
+          <div class="skill-glow"></div>
+          <div class="skill-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+          </div>
+          <h3>Team Collaboration</h3>
+          <p>Working together with others to achieve shared goals.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PROJECTS SECTION ================= -->
+  <section class="section" id="projects">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header">
+        <svg class="lightning-bolt bolt-section" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF4545"/></svg>
+        <h2 class="section-title"><span class="red-accent">04</span> My Projects</h2>
+        <p class="section-subtitle">Turning creative ideas into practical digital experiences.</p>
+      </div>
+
+      <div class="projects-grid">
+        <div class="project-card" data-tilt>
+          <div class="glass-shine"></div>
+          <div class="project-glow"></div>
+          <div class="project-preview">
+            <div class="preview-placeholder">
+              <div class="preview-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+              </div>
+              <div class="preview-label">Portfolio Preview</div>
+            </div>
+            <div class="project-status">In Progress</div>
+          </div>
+          <div class="project-content">
+            <h3>Personal Portfolio Website</h3>
+            <p>A modern responsive personal portfolio website designed to showcase my introduction, educational background, technical skills, projects, and professional journey.</p>
+            <div class="project-tech">
+              <span class="tech-badge">HTML5</span>
+              <span class="tech-badge">CSS3</span>
+              <span class="tech-badge">JavaScript</span>
+            </div>
+            <div class="project-glass-line"></div>
+          </div>
+        </div>
+
+        <div class="project-card" data-tilt>
+          <div class="glass-shine"></div>
+          <div class="project-glow"></div>
+          <div class="project-preview">
+            <div class="preview-placeholder">
+              <div class="preview-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path><circle cx="12" cy="13" r="3"></circle></svg>
+              </div>
+              <div class="preview-label">DirectFarm Concept</div>
+            </div>
+            <div class="project-status">Hackathon</div>
+          </div>
+          <div class="project-content">
+            <h3>DirectFarm</h3>
+            <p class="project-tagline">From Farmer to Consumer – Fair Prices, Fresh Products.</p>
+            <p>A project concept developed for Smart India Hackathon 2026, focusing on connecting farmers directly with consumers, reducing intermediaries, and promoting fair prices.</p>
+            <div class="project-tech">
+              <span class="tech-badge">Concept</span>
+              <span class="tech-badge">UI/UX</span>
+            </div>
+            <div class="project-glass-line"></div>
+          </div>
+        </div>
+
+        <div class="project-card" data-tilt>
+          <div class="glass-shine"></div>
+          <div class="project-glow"></div>
+          <div class="project-preview">
+            <div class="preview-placeholder">
+              <div class="preview-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 18v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="12" cy="7" r="4"></circle></svg>
+              </div>
+              <div class="preview-label">Study Platform</div>
+            </div>
+            <div class="project-status">Concept</div>
+          </div>
+          <div class="project-content">
+            <h3>Study2Success</h3>
+            <p>An educational platform project focused on creating an organized and accessible digital learning experience for students.</p>
+            <div class="project-tech">
+              <span class="tech-badge">Education</span>
+              <span class="tech-badge">Platform</span>
+            </div>
+            <div class="project-glass-line"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= EXPERIENCE SECTION ================= -->
+  <section class="section" id="experience">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header">
+        <svg class="lightning-bolt bolt-section" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF4545"/></svg>
+        <h2 class="section-title"><span class="red-accent">05</span> My Experience</h2>
+        <p class="section-subtitle">Professional internship and practical training.</p>
+      </div>
+
+      <div class="experience-card">
+        <div class="glass-shine"></div>
+        <div class="exp-glow"></div>
+        <div class="exp-header">
+          <div class="exp-badge">Ongoing</div>
+          <div class="exp-dates">7 Dec 2026 – 5 Jan 2027</div>
+        </div>
+        <div class="exp-body">
+          <h3>CodeOrbit Tech</h3>
+          <p class="exp-role">Full Stack Development Intern</p>
+          <p class="exp-batch">Batch: IND1</p>
+          <p class="exp-description">
+            Currently participating in a one-month Full Stack Development internship at CodeOrbit Tech,
+            focused on practical web development, hands-on projects, and improving technical knowledge.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ACHIEVEMENTS SECTION ================= -->
+  <section class="section" id="achievements">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header">
+        <svg class="lightning-bolt bolt-section" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF4545"/></svg>
+        <h2 class="section-title"><span class="red-accent">06</span> Achievements &amp; Activities</h2>
+        <p class="section-subtitle">Participation and milestones.</p>
+      </div>
+
+      <div class="achievements-grid">
+        <div class="achievement-card">
+          <div class="glass-shine"></div>
+          <div class="ach-glow"></div>
+          <div class="ach-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"></path><path d="M2 17l10 5 10-5"></path><path d="M2 12l10 5 10-5"></path></svg>
+          </div>
+          <h3>Smart India Hackathon 2026</h3>
+          <p class="ach-project">Project: DirectFarm</p>
+          <p class="ach-description">
+            Participated in developing a project concept addressing challenges faced by farmers due to multiple intermediaries.
+          </p>
+        </div>
+
+        <div class="achievement-card editable-card">
+          <div class="glass-shine"></div>
+          <div class="ach-glow"></div>
+          <div class="ach-icon">
+            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+          </div>
+          <h3>Add Your Achievement</h3>
+          <p class="ach-project">Certificates, Hackathons, Workshops</p>
+          <p class="ach-description editable-text">
+            Add certificates, hackathons, technical events, workshops, competitions, and future achievements here.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CONTACT SECTION ================= -->
+  <section class="section" id="contact">
+    <div class="section-overlay"></div>
+    <div class="container">
+      <div class="section-header">
+        <svg class="lightning-bolt bolt-section" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4.5 13.5H11L9.5 22 19.5 9.5H13L13 2Z" fill="#FF4545"/></svg>
+        <h2 class="section-title"><span class="red-accent">07</span> Let's Connect</h2>
+        <p class="section-subtitle">Have an idea, project, or opportunity? Feel free to connect with me.</p>
+      </div>
+
+      <div class="contact-content">
+        <div class="contact-info glass-panel">
+          <div class="glass-shine"></div>
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2 .9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+            </div>
+            <div>
+              <p class="info-label">Email</p>
+              <p class="info-value"><a href="mailto:ddnaren2008@gmail.com">ddnaren2008@gmail.com</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"></rect><line x1="8" y1="21" x2="16" y2="21"></line><line x1="12" y1="17" x2="12" y2="21"></line></svg>
+            </div>
+            <div>
+              <p class="info-label">LinkedIn</p>
+              <p class="info-value"><a href="https://linkedin.com/in/deva-darshini-n-s-74340a393" target="_blank" rel="noopener noreferrer">linkedin.com/in/deva-darshini-n-s-74340a393</a></p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-4.77 0-2.84-2.56-5.19-5.74-6.03a22.08 22.08 0 0 0-2.49-.71l-.02-.02a22.08 22.08 0 0 0-11.25 0c-.11.1-.21.21-.31.32a6.46 6.46 0 0 0-2.45 1.58c-.24.12-.48.24-.72.35a6.46 6.46 0 0 0-2.45 1.58c-.18.08-.37.17-.55.28a22.08 22.08 0 0 0-2.49.71c-3.18.84-5.74 3.19-5.74 6.03 0 3.23 3.3 5.42 6.44 4.77a3.37 3.37 0 0 0 .94 2.61v3.87a22.08 22.08 0 0 0 11.25 0c11.07 0 16.42-13.9 16.42-20.74z"/></svg>
+            </div>
+            <div>
+              <p class="info-label">GitHub</p>
+              <p class="info-value"><a href="https://github.com/Devadarshini-NS" target="_blank" rel="noopener noreferrer">github.com/Devadarshini-NS</a></p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form-wrapper glass-panel">
+          <div class="glass-shine"></div>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="name" class="form-label">Full Name</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Enter your full name" required />
+              <span class="form-error" id="name-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="email" class="form-label">Email Address</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="you@example.com" required />
+              <span class="form-error" id="email-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="subject" class="form-label">Subject</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="What is this regarding?" required />
+              <span class="form-error" id="subject-error"></span>
+            </div>
+
+            <div class="form-group">
+              <label for="message" class="form-label">Message</label>
+              <textarea id="message" name="message" class="form-textarea" rows="5" placeholder="Tell me more about your project or idea..." required></textarea>
+              <span class="form-error" id="message-error"></span>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-loading" style="display:none;">Sending...</span>
+            </button>
+
+            <div class="form-message" id="form-message"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-brand">
+          <div class="footer-logo"><span class="logo-serif">D</span><span class="logo-serif">D</span><span class="logo-dot">.</span></div>
+          <p class="footer-tagline">Building ideas into digital experiences.</p>
+        </div>
+
+        <div class="footer-links">
+          <a href="#home">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#projects">Projects</a>
+          <a href="#contact">Contact</a>
+        </div>
+
+        <div class="footer-social">
+          <a href="https://github.com/Devadarshini-NS" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-4.77 0-2.84-2.56-5.19-5.74-6.03a22.08 22.08 0 0 0-2.49-.71l-.02-.02a22.08 22.08 0 0 0-11.25 0c-.11.1-.21.21-.31.32a6.46 6.46 0 0 0-2.45 1.58c-.24.12-.48.24-.72.35a6.46 6.46 0 0 0-2.45 1.58c-.18.08-.37.17-.55.28a22.08 22.08 0 0 0-2.49.71c-3.18.84-5.74 3.19-5.74 6.03 0 3.23 3.3 5.42 6.44 4.77a3.37 3.37 0 0 0 .94 2.61v3.87a22.08 22.08 0 0 0 11.25 0c11.07 0 16.42-13.9 16.42-20.74z"/></svg>
+          </a>
+          <a href="https://linkedin.com/in/deva-darshini-n-s-74340a393" class="footer-social-link" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          </a>
+          <a href="mailto:ddnaren2008@gmail.com" class="footer-social-link" aria-label="Email">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2 .9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p class="footer-copyright">© 2026 Deva Darshini N.S. All Rights Reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 6 12 12 6 6"></polyline></svg>
+  </button>
+
+  <!-- Three.js Library (CDN) -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+    <script type="module" src="js/script.js"></script>
+</body>
+</html>

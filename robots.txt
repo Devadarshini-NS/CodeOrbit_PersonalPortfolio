@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap location (update with your live Netlify URL after deployment)
+Sitemap: https://deva-darshini-portfolio.netlify.app/sitemap.xml
